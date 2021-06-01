@@ -1,0 +1,3 @@
+Welcome to the tutorial wiki!
+KP Ekuivalen yang kami kerjakan yaitu mengenai Pembelajaran Robot Edukasi Modular. Robot edukasi modular ini di desain untuk membantu anak Sekolah Menengah Atas (SMA) dalam memahami konsep dasar dan teori perancangan robot. 
+Dalam pengerjaannya, robot tersebut menggunakan modul Arduino IDE. Kemudian di desain dengan menggunakan 2 roda, dan bisa bergerak maju, ke kanan dan ke kiri menghindari dinding penghalang. Robot tersebut juga di rancang untuk mengatur PID pada motor.
